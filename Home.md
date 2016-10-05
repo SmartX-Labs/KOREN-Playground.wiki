@@ -13,4 +13,11 @@ Temporary password :
 Name :
 Phone :
 E-mail :
+
+
 Step 2 Log-in your account to 210.114.90.12/horizon 
+
+![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/ssh_rg_1.PNG)
+![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/ssh_rg_2.PNG)
+![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/ssh_rg_3.PNG)
+![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/ssh_rg_4.PNG)
