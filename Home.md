@@ -30,3 +30,8 @@ Step 2 Log-in your account to 210.114.90.12/horizon
 Step 3 How to Create Volume and Attach the Volume to Instance
 
 ![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/volume.PNG)
+
+
+Step 4 Follow simple tutorial and enjoy your playground
+
+*You can download "How to access VMs using SSH key" and OpenStack_Volume_Guide" pdf file under this page *
