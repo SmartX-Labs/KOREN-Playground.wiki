@@ -1,6 +1,11 @@
 Welcome to the KOREN-Playground wiki!
 
 Step 1 Write registration following below form and send e-mail here : ops@smartx.kr
+
+
+
+
+
 Format
 
 Account : please write like this: <school_ID> (ex. GIST_JG)
