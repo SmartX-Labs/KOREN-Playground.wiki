@@ -28,3 +28,5 @@ Step 2 Log-in your account to 210.114.90.12/horizon
 
 
 Step 3 How to Create Volume and Attach the Volume to Instance
+
+![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/volume.PNG)
