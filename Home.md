@@ -36,3 +36,4 @@ Step 4 Follow simple tutorial and enjoy your playground
 
 *You can download "How to access VMs using SSH key" and OpenStack_Volume_Guide" pdf file under this page *
 
+[Tutorial video](https://www.youtube.com/watch?v=5RS1S0uOZts)
