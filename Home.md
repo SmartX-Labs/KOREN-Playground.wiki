@@ -35,3 +35,4 @@ Step 3 How to Create Volume and Attach the Volume to Instance
 Step 4 Follow simple tutorial and enjoy your playground
 
 *You can download "How to access VMs using SSH key" and OpenStack_Volume_Guide" pdf file under this page *
+
