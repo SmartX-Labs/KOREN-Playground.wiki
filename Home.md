@@ -3,7 +3,7 @@ Welcome to the KOREN-Playground wiki!
 Step 1 Write registration following below form and send e-mail here : ops@smartx.kr
 
 
-
+![](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/images/op1.PNG)
 
 
 Format
