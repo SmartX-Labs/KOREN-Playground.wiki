@@ -9,9 +9,13 @@ Step 1 Write registration following below form and send e-mail here : ops@smartx
 Format
 
 Account : please write like this: <school_ID> (ex. GIST_JG)
+
 Temporary password :
+
 Name :
+
 Phone :
+
 E-mail :
 
 
