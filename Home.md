@@ -6,4 +6,8 @@
 
 [Playground issues](https://github.com/SmartX-Labs/KOREN-Playground/issues)
 
-[Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/issues)
+[Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
+
+[Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
+
+[Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
