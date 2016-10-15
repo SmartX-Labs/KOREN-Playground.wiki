@@ -4,13 +4,13 @@
 
 아래 링크들을 통해 원하는 페이지로 이동하실 수 있습니다.
 
+OF@KOREN Playground를 처음 사용하시는 분께서는
 
+[Playground 사용법](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%82%AC%EC%9A%A9%EB%B2%95)로 이동해주세요.
 
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
 
 [Playground 소개](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%86%8C%EA%B0%9C)
-
-[Playground 사용법](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 [Playground Software and Documents](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Softwares-and-Documents)
 
