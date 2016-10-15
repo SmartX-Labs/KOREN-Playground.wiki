@@ -8,6 +8,6 @@
 
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
 
-[Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
+[Playground 소개](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%86%8C%EA%B0%9C)
 
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
