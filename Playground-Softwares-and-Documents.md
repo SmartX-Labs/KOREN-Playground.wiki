@@ -7,4 +7,4 @@ Softwares:
 
 Documents:
 
-[How to Access via SSH key](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/tutorials/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
+[How to Access VMs using SSH key](https://github.com/SmartX-Labs/KOREN-Playground/blob/master/tutorials/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
