@@ -6,7 +6,7 @@
 
 OF@KOREN Playground를 처음 사용하시는 분께서는
 
-[Playground 사용법](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%82%AC%EC%9A%A9%EB%B2%95)로 이동해주세요.
+[Playground 사용법](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%82%AC%EC%9A%A9%EB%B2%95)으로 이동해주세요.
 
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
 
