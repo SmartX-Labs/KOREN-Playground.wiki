@@ -2,11 +2,11 @@
 
 안녕하세요. 이 페이지는 OF@KOREN Playground 사용자를 위한 wiki 페이지입니다.
 
-아래 링크들을 통해 원하는 페이지로 이동하실 수 있습니다.
-
 OF@KOREN Playground를 처음 사용하시는 분께서는
 
 [Playground 사용법](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%82%AC%EC%9A%A9%EB%B2%95)으로 이동해주세요.
+
+아래 링크들을 통해 원하는 페이지로 이동하실 수 있습니다.
 
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
 
