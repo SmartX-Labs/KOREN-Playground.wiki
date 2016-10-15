@@ -5,3 +5,5 @@
 사용 중 문의사항은 본 repository의 issue 페이지나 이메일 ops@smartx.kr를 통해 문의바랍니다.
 
 [Playground issues](https://github.com/SmartX-Labs/KOREN-Playground/issues)
+
+[Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/issues)
