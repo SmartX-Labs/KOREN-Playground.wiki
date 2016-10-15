@@ -5,7 +5,6 @@
 아래 링크들을 통해 원하는 페이지로 이동하실 수 있습니다.
 
 
-[Playground issues](https://github.com/SmartX-Labs/KOREN-Playground/issues)
 
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
 
