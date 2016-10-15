@@ -10,6 +10,8 @@ OF@KOREN Playground를 처음 사용하시는 분께서는
 
 아래 링크들을 통해 원하는 페이지로 이동하실 수 있습니다.
 
+##OF@KOREN Platform Links
+
 [Playground Map](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Map)
 
 [Playground 소개](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%86%8C%EA%B0%9C)
