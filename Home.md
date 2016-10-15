@@ -1,5 +1,7 @@
 # Welcome to OF@KOREN Playground wiki
 
+![](https://raw.githubusercontent.com/SmartX-Labs/KOREN-Playground/master/images/main.png)
+
 안녕하세요. 이 페이지는 OF@KOREN Playground 사용자를 위한 wiki 페이지입니다.
 
 OF@KOREN Playground를 처음 사용하시는 분께서는
