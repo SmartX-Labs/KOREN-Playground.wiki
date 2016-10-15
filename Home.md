@@ -11,3 +11,5 @@
 [Playground 소개](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%86%8C%EA%B0%9C)
 
 [Playground 사용법](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-%EC%82%AC%EC%9A%A9%EB%B2%95)
+
+[Playground Software and Documents](https://github.com/SmartX-Labs/KOREN-Playground/wiki/Playground-Softwares-and-Documents)
