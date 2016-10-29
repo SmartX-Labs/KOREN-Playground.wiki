@@ -3,6 +3,8 @@
 각 링크를 통해 원하는 Software나 Document를 조회하실 수 있습니다.
 
 Softwares:
+[Open API for OF@KOREN Playground Visibility](https://github.com/SmartX-Labs/KOREN-Playground/tree/master/Software/API)
+
 
 
 Documents:
